@@ -1,0 +1,16 @@
+<h1>{{ category.name }}</h1>
+
+{% for listing in listings %}
+    <div>
+        <h3>
+            <a href="{% url 'listing' listing.id %}">
+                {{ listing.title }}
+            </a>
+        </h3>
+
+        <p>{{ listing.description }}</p>
+        <p>Base price: {{ listing.bid_base }}</p>
+    </div>
+{% empty %}
+    <p>No listings in this category.</p>
+{% endfor %}

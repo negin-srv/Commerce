@@ -1,0 +1,9 @@
+<h1> My Watchlist</h1>
+{%for listing in listings%}
+    <h3>{{listing.title}}</h3>
+    <p>{{listing.description}}</p>
+    <p>{{listing.bid_base}}</p>
+    <hr> 
+{%empty%}
+    <p>no items exists</p>
+{%endfor%}
